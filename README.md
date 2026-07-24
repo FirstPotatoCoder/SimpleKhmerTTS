@@ -45,7 +45,7 @@ weights/                 (gitignored) downloaded .pt / .ckpt files go here
 Weights are hosted on Hugging Face, not committed to this repo — run
 `scripts/download_weights.py` to fetch them.
 
-## Samples
+## Samples (Toggle the sound-on)
 
 https://github.com/user-attachments/assets/cc765e8c-f61f-4696-8fbc-488fc3008b2c
 
