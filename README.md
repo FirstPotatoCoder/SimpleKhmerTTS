@@ -48,8 +48,11 @@ Weights are hosted on Hugging Face, not committed to this repo — run
 ## Samples
 
 https://github.com/user-attachments/assets/cc765e8c-f61f-4696-8fbc-488fc3008b2c
+
 https://github.com/user-attachments/assets/1c26dba1-b4f7-4e03-a416-265a1223c80a
+
 https://github.com/user-attachments/assets/c83978f6-a928-4ab2-b0fe-bb447bbe8a9b
+
 https://github.com/user-attachments/assets/a6d7188b-3914-4f82-9a92-b37010dc8f89
 
 ## Limitations
