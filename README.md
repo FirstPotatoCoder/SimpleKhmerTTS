@@ -2,13 +2,13 @@
 
 Decoder-only transformer TTS, using [WavTokenizer](https://github.com/jishengpeng/WavTokenizer) as the audio codec and [DDD-Cambodia/khmer-speech-dataset](https://huggingface.co/datasets/DDD-Cambodia/khmer-speech-dataset) as dataset.
 
-Listen to samples on the [Hugging Face model page](https://huggingface.co/AnotherPotatoCoder/Khmer-TTS).
+Weights and samples on the [Hugging Face model page](https://huggingface.co/AnotherPotatoCoder/Khmer-TTS).
 
 ## Setup
 
 ```bash
 git clone https://github.com/FirstPotatoCoder/SimpleKhmerTTS.git
-cd SimpleTTS
+cd SimpleKhmerTTS
 pip install -q -r requirements.txt
 python scripts/download_weights.py
 ```
@@ -25,10 +25,11 @@ Or from Python:
 from tts.inference import TTSPipeline
 
 pipe = TTSPipeline(
-tts_weights="weights/tts.pt",
-wavtokenizer_weights="weights/wavtokenizer.ckpt",
-wavtokenizer_config="configs/wavtokenizer_config.yaml",
+    tts_weights="weights/tts.pt",
+    wavtokenizer_weights="weights/wavtokenizer.ckpt",
+    wavtokenizer_config="configs/wavtokenizer_config.yaml"
 )
+
 pipe.generate(" ភាសាខ្មែរមានអក្សរច្រើន ហើយពិបាកសរសេរបន្តិច។", speaker_id=1, out_path="out.wav")
 ```
 
