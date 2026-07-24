@@ -1,7 +1,8 @@
 # SimpleKhmerTTS
 
-Decoder-only transformer TTS, using [WavTokenizer](https://github.com/jishengpeng/WavTokenizer)
-as the audio codec.
+Decoder-only transformer TTS, using [WavTokenizer](https://github.com/jishengpeng/WavTokenizer) as the audio codec and [DDD-Cambodia/khmer-speech-dataset](https://huggingface.co/datasets/DDD-Cambodia/khmer-speech-dataset) as dataset.
+
+Listen to samples on the [Hugging Face model page](https://huggingface.co/AnotherPotatoCoder/Khmer-TTS).
 
 ## Setup
 
